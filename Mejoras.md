@@ -1,2 +1,2 @@
 ## Método de calculoMinasAdjuntas
-Este método recibe la posición de la casilla pulsada, recorre el tablero de juego comprobando para no salirse del mismo si hay o no minas en caso de que hubiera aumenta el contador, al final devuelve el número de minas que hay alrededor de la casilla pulsada.
+Este método recibe la posición de la casilla pulsada, recorre el tablero de juego comprobando para no salirse del mismo si hay o no minas, en caso de que hubiera aumenta el contador y al final devuelve el número de minas que hay alrededor de la casilla pulsada.
