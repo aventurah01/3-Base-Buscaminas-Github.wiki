@@ -1,0 +1,1 @@
+![](https://github.com/aventurah01/recursos/blob/main/mina.png)
